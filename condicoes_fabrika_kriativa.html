@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Condições de Fornecimento, Instalação, Garantia e Aceite | Fábrika Kriativa</title>
+<style>
+:root{
+  --bg:#f7f5f1;
+  --surface:#ffffff;
+  --text:#262626;
+  --muted:#66625d;
+  --line:#ded9d1;
+  --accent:#d99a22;
+  --accent-dark:#a87010;
+  --soft:#fbf7ee;
+  --shadow:0 10px 30px rgba(0,0,0,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.58;
+}
+.wrapper{max-width:1100px;margin:0 auto;padding:28px 20px 56px}
+.hero{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:20px;
+  padding:28px;
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-weight:800;letter-spacing:.02em}
+.brand-mark{width:34px;height:4px;background:var(--accent);border-radius:999px;display:inline-block}
+h1{font-size:clamp(1.55rem,4vw,2.35rem);line-height:1.15;margin:0 0 10px}
+.subtitle{margin:0;color:var(--muted);font-size:1rem;max-width:800px}
+.version{margin-top:14px;display:inline-flex;padding:6px 10px;border-radius:999px;background:var(--soft);color:var(--accent-dark);font-size:.85rem;font-weight:700}
+.notice{
+  margin-top:18px;
+  padding:14px 16px;
+  background:var(--soft);
+  border-left:4px solid var(--accent);
+  border-radius:10px;
+  color:#4b463f;
+  font-size:.95rem;
+}
+.nav-card{
+  position:sticky;top:0;z-index:10;
+  background:rgba(247,245,241,.96);
+  backdrop-filter:blur(8px);
+  padding:10px 0 14px;
+  margin-bottom:10px;
+}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:thin}
+.tab-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--text);
+  padding:11px 14px;border-radius:999px;font-weight:700;white-space:nowrap;cursor:pointer;
+  transition:.2s ease;
+}
+.tab-btn:hover{border-color:#bbb3a8;transform:translateY(-1px)}
+.tab-btn.active{background:var(--text);color:white;border-color:var(--text)}
+.tab-btn.priority{box-shadow:inset 0 -3px 0 var(--accent)}
+.panel{
+  display:none;background:var(--surface);border:1px solid var(--line);border-radius:20px;
+  padding:28px;box-shadow:var(--shadow)
+}
+.panel.active{display:block}
+.panel h2{margin:0 0 6px;font-size:1.55rem}
+.panel-intro{color:var(--muted);margin:0 0 22px}
+.section{padding:18px 0;border-top:1px solid var(--line)}
+.section:first-of-type{border-top:none;padding-top:8px}
+h3{font-size:1.05rem;margin:0 0 8px}
+p{margin:0 0 10px}
+ul{margin:8px 0 0 20px;padding:0}
+li{margin:4px 0}
+strong{font-weight:800}
+.footer{margin-top:22px;color:var(--muted);font-size:.88rem;text-align:center;padding:0 10px}
+@media (max-width:700px){
+  .wrapper{padding:16px 12px 38px}
+  .hero,.panel{border-radius:16px;padding:20px}
+  .hero{margin-bottom:10px}
+  .nav-card{padding-top:8px}
+  .tab-btn{padding:10px 12px;font-size:.92rem}
+  .section{padding:16px 0}
+}
+@media print{
+  .nav-card{display:none}
+  body{background:white}
+  .wrapper{max-width:none;padding:0}
+  .hero,.panel{box-shadow:none;border:none;border-radius:0;padding:16px 0}
+  .panel{display:block!important;page-break-before:auto}
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <header class="hero">
+    <div class="brand"><span class="brand-mark"></span> Fábrika Kriativa</div>
+    <h1>Condições de Fornecimento, Instalação, Garantia e Aceite</h1>
+    <p class="subtitle">Consulte abaixo as condições aplicáveis ao seu pedido. As condições específicas devem ser consideradas conforme os produtos e/ou serviços contratados.</p>
+    <span class="version">Versão 08/2026</span>
+    <div class="notice"><strong>Importante:</strong> as Condições Gerais, Garantia e Aceite se aplicam a todos os pedidos. As demais seções devem ser consultadas de acordo com o produto ou serviço contratado.</div>
+  </header>
+
+  <div class="nav-card" aria-label="Navegação das condições">
+    <div class="tabs" role="tablist">
+      <button class="tab-btn priority active" data-tab="gerais" role="tab">Condições Gerais</button>
+      <button class="tab-btn" data-tab="cortinas" role="tab">Cortinas e Persianas</button>
+      <button class="tab-btn" data-tab="papel" role="tab">Papel de Parede e Adesivo</button>
+      <button class="tab-btn" data-tab="estofados" role="tab">Estofados e Cabeceiras</button>
+      <button class="tab-btn" data-tab="entrega" role="tab">Entrega e Retirada</button>
+      <button class="tab-btn priority" data-tab="garantia" role="tab">Garantia e Aceite</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="panel active" id="gerais" role="tabpanel">
+      <h2>Condições Gerais</h2>
+      <p class="panel-intro">Aplicáveis a todos os pedidos, conforme as características do produto ou serviço contratado.</p>
+
+      <div class="section"><h3>Aprovação do pedido</h3>
+        <p>Antes da aprovação, o cliente deverá conferir os produtos, modelos, medidas, quantidades, cores, tecidos, acabamentos e demais especificações descritas no orçamento.</p>
+        <p>A aprovação do pedido confirma as especificações escolhidas e autoriza a compra de materiais, fabricação e/ou execução dos serviços contratados.</p>
+        <p>Após a aprovação e o início da compra, produção ou separação dos materiais, alterações estarão sujeitas à análise de viabilidade, podendo gerar custos adicionais ou não ser mais possíveis.</p>
+      </div>
+
+      <div class="section"><h3>Medidas</h3>
+        <p>A Fábrika Kriativa se responsabiliza pelas medidas aferidas diretamente por sua equipe no local.</p>
+        <p>Quando o cliente optar por fornecer as medidas, estas serão utilizadas conforme informadas, ficando sob sua responsabilidade eventuais divergências, incompatibilidades ou impossibilidade de instalação delas decorrentes.</p>
+        <p>Eventuais custos de ajustes, nova fabricação, materiais, deslocamentos ou nova instalação decorrentes de medidas fornecidas incorretamente pelo cliente serão objeto de orçamento adicional.</p>
+        <p>Qualquer dúvida ou divergência relacionada às medidas deverá ser informada antes da aprovação do pedido.</p>
+      </div>
+
+      <div class="section"><h3>Cores, tecidos e materiais</h3>
+        <p>Amostras, catálogos, mostruários, fotografias e imagens digitais são utilizados como referência para a escolha dos materiais.</p>
+        <p>Podem ocorrer pequenas variações de tonalidade, textura ou aparência entre a amostra apresentada e o material efetivamente fornecido, especialmente em razão de diferenças entre lotes de fabricação, características do próprio material, iluminação do ambiente ou reprodução de cores em telas.</p>
+        <p>Variações inerentes ao material ou ao processo de fabricação não caracterizam defeito.</p>
+      </div>
+
+      <div class="section"><h3>Condições do local</h3>
+        <p>É responsabilidade do cliente garantir que o local esteja em condições adequadas, seguras e acessíveis para a execução do serviço na data agendada.</p>
+        <p>O ambiente deverá estar livre de móveis, objetos, equipamentos ou outros elementos que impeçam ou dificultem o acesso e a realização do serviço.</p>
+        <p>Sempre que necessário para a execução, deverá haver ponto de energia elétrica disponível e em funcionamento.</p>
+        <p>Caso sejam identificadas condições que impeçam ou tornem insegura a execução, o serviço poderá ser suspenso até que o local seja adequadamente preparado.</p>
+      </div>
+
+      <div class="section"><h3>Instalações e redes embutidas</h3>
+        <p>Nos serviços que envolvam perfurações ou fixações em paredes, tetos, sancas, forros ou outras superfícies, é responsabilidade do cliente verificar e informar previamente a existência e localização de tubulações hidráulicas, gás, instalações elétricas, conduítes, sistemas de climatização ou quaisquer outras redes embutidas.</p>
+        <p>Quando não dispuser dessas informações, o cliente deverá providenciar a verificação junto ao responsável pelo imóvel, construtora, condomínio ou profissional habilitado antes da instalação.</p>
+        <p>A Fábrika Kriativa não possui meios de identificar redes ou tubulações totalmente ocultas e sem qualquer indicação aparente de sua localização.</p>
+        <p>Caso existam plantas, projetos, sinalizações, informações prévias ou condições aparentes que indiquem a presença dessas instalações, elas deverão ser disponibilizadas à equipe antes do início do serviço.</p>
+        <p>Havendo dúvida razoável sobre a segurança de determinado ponto de perfuração, a instalação poderá ser suspensa até que o cliente providencie a confirmação das condições do local ou indique um ponto seguro para continuidade.</p>
+      </div>
+
+      <div class="section"><h3>Serviços não inclusos</h3>
+        <p>O orçamento contempla exclusivamente os produtos e serviços nele discriminados.</p>
+        <p>Retirada, desmontagem, deslocamento ou alteração de móveis, equipamentos, cortinas, persianas, trilhos, varões, revestimentos ou quaisquer outros itens existentes não estão incluídos, salvo quando expressamente previstos no pedido.</p>
+        <p>Caso seja necessária alguma intervenção adicional para viabilizar a execução, sua realização dependerá de avaliação de viabilidade e poderá ser objeto de orçamento complementar.</p>
+      </div>
+
+      <div class="section"><h3>Situações não previstas</h3>
+        <p>O orçamento é elaborado com base nas informações fornecidas pelo cliente e nas condições aparentes verificadas, quando houver visita técnica.</p>
+        <p>Situações não informadas ou que não pudessem ser identificadas previamente e que demandem materiais, mão de obra, deslocamentos ou serviços adicionais poderão resultar em orçamento complementar antes da continuidade do serviço.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="cortinas" role="tabpanel">
+      <h2>Cortinas e Persianas</h2>
+      <p class="panel-intro">Condições específicas para fornecimento, instalação e manutenção.</p>
+
+      <div class="section"><h3>Condições para instalação</h3>
+        <p>Paredes, tetos, sancas, forros e demais superfícies destinadas à fixação deverão apresentar condições estruturais adequadas para receber trilhos, suportes e demais componentes.</p>
+        <p>Condições especiais, como drywall, gesso, revestimentos ou outras particularidades conhecidas do local deverão ser informadas previamente.</p>
+        <p>Caso sejam identificadas condições que impeçam ou tornem insegura a fixação, a instalação ficará suspensa até que o cliente providencie a adequação necessária.</p>
+      </div>
+
+      <div class="section"><h3>Itens existentes no local</h3>
+        <p>A retirada ou desmontagem de cortinas, persianas, trilhos, varões, suportes ou outros itens existentes somente será realizada quando estiver expressamente prevista no pedido.</p>
+        <p>Quando uma remoção ou adequação não contratada for necessária para viabilizar a instalação, sua possibilidade de execução será avaliada separadamente.</p>
+      </div>
+
+      <div class="section"><h3>Uso, regulagem e manutenção</h3>
+        <p>Cortinas, persianas, trilhos, motores, comandos e demais mecanismos podem necessitar de limpeza, regulagem ou manutenção ao longo de sua utilização.</p>
+        <p>Regulagens decorrentes do uso, limpeza, manutenção periódica, desgaste natural, danos provocados por uso inadequado, acidentes, umidade, intervenção de terceiros ou outras situações externas não caracterizam defeito de fabricação ou instalação.</p>
+        <p>Serviços de regulagem, manutenção, substituição de componentes ou outros atendimentos que não estejam cobertos pela garantia poderão ser realizados mediante disponibilidade, com orçamento prévio, podendo incluir custos de mão de obra, materiais e deslocamento.</p>
+        <p>A garantia não representa manutenção permanente ou ilimitada do produto.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="papel" role="tabpanel">
+      <h2>Papel de Parede e Papel Adesivo</h2>
+      <p class="panel-intro">Condições da superfície, aplicação e cuidados posteriores.</p>
+
+      <div class="section"><h3>Condições da parede</h3>
+        <p>A superfície destinada à aplicação deverá estar seca, limpa, firme, lisa e adequadamente preparada para receber o revestimento.</p>
+        <p>A parede não deverá apresentar infiltrações, umidade, mofo, descascamentos, partes soltas, excesso de poeira, gordura ou irregularidades que possam comprometer a aderência ou o acabamento.</p>
+      </div>
+
+      <div class="section"><h3>Preparação da superfície</h3>
+        <p>A Fábrika Kriativa <strong>não realiza preparação, correção, regularização, pintura, aplicação de massa ou qualquer outro tratamento da parede.</strong></p>
+        <p>Caso a equipe identifique que a superfície não apresenta condições adequadas para aplicação, o serviço ficará suspenso até que o cliente providencie a devida preparação por profissional de sua escolha.</p>
+      </div>
+
+      <div class="section"><h3>Condições preexistentes</h3>
+        <p>A Fábrika Kriativa não se responsabiliza por falhas decorrentes de condições preexistentes da parede, como infiltração, umidade, fissuras, movimentação estrutural, desprendimento de massa, tinta ou revestimentos anteriores, ou outras condições que possam comprometer a aderência e durabilidade do material.</p>
+      </div>
+
+      <div class="section"><h3>Remoção de revestimentos existentes</h3>
+        <p>A retirada de papel de parede, papel adesivo ou outros revestimentos existentes somente será realizada quando estiver expressamente prevista no pedido.</p>
+        <p>Caso a remoção revele condições inadequadas da parede, o serviço de instalação ficará suspenso até que o cliente providencie a devida preparação da superfície.</p>
+      </div>
+
+      <div class="section"><h3>Acabamento e características do material</h3>
+        <p>Emendas, encontros, recortes e ajustes fazem parte do processo normal de instalação e serão executados conforme as características do ambiente e do material escolhido.</p>
+        <p>Materiais com estampas, texturas, relevos ou desenhos podem exigir alinhamentos e recortes específicos, podendo haver variação no aproveitamento conforme o padrão do produto.</p>
+      </div>
+
+      <div class="section"><h3>Cuidados após a instalação</h3>
+        <p>Após a instalação, o revestimento deverá ser preservado de umidade, salvo quando houver informação técnica do fabricante indicando que o material é adequado para essa condição.</p>
+        <p>Também deverão ser evitados infiltrações, atritos, impactos, produtos de limpeza inadequados ou qualquer intervenção que possa danificar o material.</p>
+        <p>Danos ou alterações decorrentes dessas condições não caracterizam falha de instalação.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="estofados" role="tabpanel">
+      <h2>Estofados e Cabeceiras</h2>
+      <p class="panel-intro">Condições aplicáveis à reforma, confecção, instalação e cuidados de uso.</p>
+
+      <div class="section"><h3>Condições da peça</h3>
+        <p>Nos serviços de reforma de estofados, o orçamento considera as condições aparentes da peça no momento da avaliação.</p>
+        <p>Caso, após a desmontagem, sejam identificadas necessidades não aparentes previamente, como reparos estruturais, substituição de componentes internos ou outras intervenções necessárias à adequada execução do serviço, o cliente será informado.</p>
+        <p>Serviços adicionais serão apresentados em orçamento complementar antes de sua execução.</p>
+      </div>
+
+      <div class="section"><h3>Peças fixadas em paredes</h3>
+        <p>Cabeceiras, painéis, encostos e demais peças que exijam fixação somente serão instalados quando a superfície apresentar condições estruturais adequadas.</p>
+        <p>As condições relativas a tubulações, instalações elétricas e demais redes embutidas seguem o disposto nas Condições Gerais.</p>
+        <p>Caso seja identificada condição que impeça ou torne insegura a fixação, a instalação ficará suspensa até que o cliente providencie a adequação necessária.</p>
+      </div>
+
+      <div class="section"><h3>Características da reforma</h3>
+        <p>Em reformas de estofados podem ocorrer pequenas diferenças de volume, tensão, acomodação ou aparência em razão das características da estrutura existente, dos materiais internos e do novo revestimento utilizado.</p>
+        <p>A reforma considera as características e limitações estruturais da peça existente.</p>
+      </div>
+
+      <div class="section"><h3>Cuidados de uso</h3>
+        <p>Tecidos e revestimentos deverão ser utilizados e higienizados de acordo com as orientações aplicáveis ao material escolhido.</p>
+        <p>Danos decorrentes de produtos de limpeza inadequados, excesso de umidade, exposição incompatível com o material, atrito excessivo, animais, objetos cortantes, acidentes ou uso inadequado não caracterizam defeito do serviço.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="entrega" role="tabpanel">
+      <h2>Entrega e Retirada</h2>
+      <p class="panel-intro">Condições de acesso e movimentação quando houver retirada ou entrega de peças.</p>
+
+      <div class="section"><h3>Condições de acesso</h3>
+        <p>Quando o pedido envolver retirada ou entrega de peças pela Fábrika Kriativa, o cliente deverá garantir condições adequadas e seguras de acesso ao imóvel e ao ambiente.</p>
+        <p>Portas, corredores, elevadores, escadas, garagens e demais áreas de circulação deverão estar livres e permitir a movimentação segura das peças.</p>
+        <p>Condições especiais de acesso, restrições de horário, necessidade de autorização do condomínio ou limitações para utilização de elevadores deverão ser informadas previamente.</p>
+      </div>
+
+      <div class="section"><h3>Liberação do ambiente</h3>
+        <p>O percurso necessário para retirada ou entrega deverá estar livre de móveis, objetos ou outros itens que impeçam ou dificultem a movimentação das peças.</p>
+        <p>A Fábrika Kriativa não realiza desmontagem ou alteração de portas, esquadrias, guarda-corpos, móveis, equipamentos ou outros elementos do imóvel para viabilizar a passagem, salvo quando expressamente previsto no pedido.</p>
+      </div>
+
+      <div class="section"><h3>Impossibilidade de retirada ou entrega</h3>
+        <p>Caso a retirada ou entrega não possa ser realizada em razão de condições de acesso, restrições do imóvel ou ausência de liberação adequada do local, poderá ser necessário novo agendamento.</p>
+        <p>Custos adicionais decorrentes de novo deslocamento, visita ou necessidade de recursos não previstos inicialmente poderão ser cobrados mediante prévia informação ao cliente.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="garantia" role="tabpanel">
+      <h2>Garantia e Aceite</h2>
+      <p class="panel-intro">Regras de garantia, assistência, conferência e comunicação de não conformidades.</p>
+
+      <div class="section"><h3>Cobertura da garantia</h3>
+        <p>Os produtos e serviços fornecidos pela Fábrika Kriativa possuem garantia nos termos da legislação aplicável e, quando houver, garantia adicional oferecida pelo respectivo fabricante.</p>
+        <p>A garantia destina-se à correção de defeitos de fabricação, fornecimento ou execução, após avaliação da origem da ocorrência.</p>
+      </div>
+
+      <div class="section"><h3>Situações não caracterizadas como garantia</h3>
+        <p>Não são considerados defeitos cobertos por garantia situações decorrentes de:</p>
+        <ul>
+          <li>desgaste natural pelo uso;</li>
+          <li>limpeza ou manutenção periódica;</li>
+          <li>regulagens e ajustes decorrentes da utilização;</li>
+          <li>uso inadequado, acidentes ou impactos;</li>
+          <li>danos provocados por animais, objetos ou terceiros;</li>
+          <li>umidade, infiltração ou condições inadequadas do ambiente;</li>
+          <li>utilização de produtos de limpeza incompatíveis;</li>
+          <li>alterações, reparos ou intervenções realizados por terceiros;</li>
+          <li>condições estruturais ou preexistentes do local que não tenham relação com o produto ou serviço executado.</li>
+        </ul>
+        <p style="margin-top:10px">A garantia não representa manutenção permanente ou ilimitada do produto.</p>
+      </div>
+
+      <div class="section"><h3>Solicitação de assistência</h3>
+        <p>Toda solicitação de assistência será avaliada para identificação da possível causa e verificação de eventual cobertura pela garantia.</p>
+        <p>Quando necessário, poderá ser solicitada documentação complementar, como fotos e vídeos, ou agendada avaliação técnica no local.</p>
+      </div>
+
+      <div class="section"><h3>Serviços fora da garantia</h3>
+        <p>Regulagens, manutenções, limpeza, substituição de componentes, reparos ou outras intervenções não relacionadas a defeito coberto pela garantia poderão ser realizadas mediante disponibilidade e orçamento prévio.</p>
+        <p>Quando houver necessidade de deslocamento para atendimento não coberto pela garantia, poderá ser aplicada taxa de visita técnica, previamente informada ao cliente.</p>
+      </div>
+
+      <div class="section"><h3>Garantia do fabricante</h3>
+        <p>Quando o produto possuir garantia adicional concedida pelo fabricante, serão observados os respectivos prazos, condições de cobertura e procedimentos estabelecidos por ele, sem prejuízo da garantia legal aplicável.</p>
+      </div>
+
+      <div class="section"><h3>Conferência após entrega ou instalação</h3>
+        <p>Após a entrega ou conclusão do serviço, o cliente terá o prazo de <strong>7 (sete) dias corridos</strong> para comunicar à Fábrika Kriativa eventuais não conformidades aparentes relacionadas à execução, acabamento, medidas, posicionamento, instalação ou demais condições visualmente verificáveis.</p>
+      </div>
+
+      <div class="section"><h3>Aceite</h3>
+        <p>Na ausência de manifestação nesse período, a entrega ou instalação será considerada <strong>aceita quanto às condições aparentes e verificáveis após sua conclusão</strong>, inclusive quando o cliente ou responsável não estiver presente no local no momento da execução.</p>
+      </div>
+
+      <div class="section"><h3>Comunicação de não conformidades</h3>
+        <p>Sempre que possível, a comunicação deverá ser acompanhada de fotos, vídeos ou outras informações que auxiliem na avaliação inicial da ocorrência.</p>
+        <p>A Fábrika Kriativa poderá solicitar informações adicionais ou realizar avaliação técnica quando necessário para identificar a origem da situação apresentada.</p>
+      </div>
+
+      <div class="section"><h3>Ocorrências posteriores</h3>
+        <p>Danos, alterações ou condições surgidas após a entrega ou instalação em decorrência de uso, movimentação de móveis ou objetos, intervenção de terceiros, acidentes, umidade, infiltração, condições estruturais do imóvel ou outros fatores externos não caracterizam, por si só, não conformidade do produto ou serviço executado.</p>
+      </div>
+
+      <div class="section"><h3>Garantia legal</h3>
+        <p>O prazo de 7 dias refere-se exclusivamente à <strong>conferência e aceite das condições aparentes da entrega ou instalação</strong> e não limita os direitos de garantia previstos na legislação aplicável, inclusive em relação a eventuais vícios que não fossem perceptíveis no momento da conclusão.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    A aprovação do orçamento ou pedido representa a ciência destas condições e das especificações nele descritas, aplicáveis conforme os produtos e serviços contratados, sem prejuízo dos direitos assegurados pela legislação vigente.
+  </footer>
+</div>
+<script>
+const buttons=[...document.querySelectorAll('.tab-btn')];
+const panels=[...document.querySelectorAll('.panel')];
+function activate(id){
+  buttons.forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
+  panels.forEach(p=>p.classList.toggle('active',p.id===id));
+  const panel=document.getElementById(id);
+  if(panel && window.innerWidth<800){
+    const y=document.querySelector('.nav-card').offsetTop;
+    window.scrollTo({top:y,behavior:'smooth'});
+  }
+  history.replaceState(null,'','#'+id);
+}
+buttons.forEach(btn=>btn.addEventListener('click',()=>activate(btn.dataset.tab)));
+const initial=location.hash.replace('#','');
+if(initial && document.getElementById(initial)) activate(initial);
+</script>
+</body>
+</html>
